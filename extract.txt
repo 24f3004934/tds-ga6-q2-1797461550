@@ -1,0 +1,21 @@
+import requests
+import json
+
+# Instructions and python script used to extract the exact revenue from the interactive chart
+
+# 1. Open the chart page and extract assignment ID and data points.
+# 2. Map date codes to whole-dollar integers.
+# 3. Format as {"assignment": "YOUR-ID", "values": {"D01": 12345, ...}}
+
+# Example script snippet:
+url = "https://ds.study.iitm.ac.in/..."
+response = requests.get(url)
+# Parse chart data using BeautifulSoup or Selenium
+data = {
+    "assignment": "SAMPLE_ASSIGNMENT_ID",
+    "values": {
+        "D01": 1500,
+        "D02": 2300
+    }
+}
+print(json.dumps(data))
